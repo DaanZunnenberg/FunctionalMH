@@ -150,4 +150,4 @@ tests/
 
 ---
 
-_Last reviewed: 2026-08-31._
+_Last reviewed: 2026-12-23._
